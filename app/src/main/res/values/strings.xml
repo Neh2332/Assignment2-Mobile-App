@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Assignment1</string>
+    <string name="emi_calculator">EMI Calculator</string>
+    <string name="loan_amount">Loan Amount</string>
+    <string name="interest_rate">Interest Rate (%)</string>
+    <string name="loan_tenure_years">Loan Tenure (Years)</string>
+    <string name="calculate_emi">Calculate EMI</string>
+    <string name="monthly_emi">Monthly EMI:</string>
+    <string name="budget_planner">Budget Planner</string>
+    <string name="monthly_income">Monthly Income</string>
+    <string name="monthly_expenses">Monthly Expenses</string>
+    <string name="calculate_savings">Calculate Savings</string>
+    <string name="your_savings">Your Savings:</string>
+</resources>
