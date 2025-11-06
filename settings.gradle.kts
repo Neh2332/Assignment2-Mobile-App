@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Assignment1"
-include(":app")
+rootProject.name = "SOFE_4640U_Assignment2"
+include(":assignment2")
  

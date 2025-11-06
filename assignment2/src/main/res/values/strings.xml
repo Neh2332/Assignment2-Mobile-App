@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">SOFE_4640U_Assignment2</string>
+    <string name="address_hint">Address</string>
+    <string name="latitude_hint">Latitude</string>
+    <string name="longitude_hint">Longitude</string>
+    <string name="add_button_text">Add</string>
+    <string name="update_button_text">Update</string>
+    <string name="delete_button_text">Delete</string>
+    <string name="search_button_text">Search</string>
+    <string name="add_location_cd">Add a new location</string>
+    <string name="update_location_cd">Update the selected location</string>
+    <string name="delete_location_cd">Delete the selected location</string>
+    <string name="search_location_cd">Search for a location</string>
+    <string name="add_or_update_button_text">Add or Update this Location</string>
+    <string name="add_by_pin_button_text">Add by Pin</string>
+    <string name="name_this_location_button_text">Name this Location</string>
+    <string name="cancel_pin_mode_button_text">Cancel Pin Mode</string>
+    <string name="location_name_hint">Location Name</string>
+</resources>
